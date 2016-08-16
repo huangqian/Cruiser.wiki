@@ -1,4 +1,4 @@
-## Cruiser(巡洋舰)
+## Cruiser
 
 ### 介绍
 
