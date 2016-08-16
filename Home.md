@@ -6,11 +6,11 @@ Cruiser是随身云dmp团队开发的一个对象和HBase schema的映射框架�
 
 ### 概念
 
-   关于Cruiser中的一些概念，请[参考](../concept)
+   关于Cruiser中的一些概念，请[参考](concept)
 
 ### 快速入门
    
-   [快速入门](../quick-start)
+   [快速入门](quick-start)
 
 ### 计划
     
